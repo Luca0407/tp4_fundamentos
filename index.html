@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Wipper Insumos - E-commerce</title>
-    <link rel="stylesheet" href="public2/style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -57,140 +57,7 @@
 
         <!-- Productos estáticos de ejemplo -->
         <div id="productsContainer" class="products-grid">
-            <div class="product-card" onclick="viewProduct(1)">
-                <div class="product-image smartphone">
-                    📱
-                </div>
-                <div class="product-info">
-                    <div class="product-name">iPhone 14 Pro</div>
-                    <div class="product-description">El iPhone más avanzado con chip A16 Bionic, cámara de 48MP y pantalla Super Retina XDR de 6.1"</div>
-                    <div class="product-price">$1,199.99</div>
-                    <div class="product-stock">Stock: 15 unidades</div>
-                    <button class="add-to-cart" onclick="addToCart(event, 1, 'iPhone 14 Pro', 1199.99)">
-                        Agregar al carrito
-                    </button>
-                </div>
-            </div>
-
-            <div class="product-card" onclick="viewProduct(2)">
-                <div class="product-image laptop">
-                    💻
-                </div>
-                <div class="product-info">
-                    <div class="product-name">MacBook Pro 14"</div>
-                    <div class="product-description">MacBook Pro con chip M2 Pro, 16GB RAM, 512GB SSD. Pantalla Liquid Retina XDR de 14.2"</div>
-                    <div class="product-price">$2,399.99</div>
-                    <div class="product-stock">Stock: 8 unidades</div>
-                    <button class="add-to-cart" onclick="addToCart(event, 2, 'MacBook Pro 14', 2399.99)">
-                        Agregar al carrito
-                    </button>
-                </div>
-            </div>
-
-            <div class="product-card" onclick="viewProduct(3)">
-                <div class="product-image tablet">
-                    📟
-                </div>
-                <div class="product-info">
-                    <div class="product-name">iPad Air</div>
-                    <div class="product-description">iPad Air con chip M1, pantalla Liquid Retina de 10.9", Wi-Fi, 64GB</div>
-                    <div class="product-price">$599.99</div>
-                    <div class="product-stock">Stock: 12 unidades</div>
-                    <button class="add-to-cart" onclick="addToCart(event, 3, 'iPad Air', 599.99)">
-                        Agregar al carrito
-                    </button>
-                </div>
-            </div>
-
-            <div class="product-card" onclick="viewProduct(4)">
-                <div class="product-image smartphone">
-                    📱
-                </div>
-                <div class="product-info">
-                    <div class="product-name">Samsung Galaxy S23</div>
-                    <div class="product-description">Smartphone con cámara de 50MP, pantalla Dynamic AMOLED 2X de 6.1", 8GB RAM</div>
-                    <div class="product-price">$899.99</div>
-                    <div class="product-stock">Stock: 20 unidades</div>
-                    <button class="add-to-cart" onclick="addToCart(event, 4, 'Samsung Galaxy S23', 899.99)">
-                        Agregar al carrito
-                    </button>
-                </div>
-            </div>
-
-            <div class="product-card" onclick="viewProduct(5)">
-                <div class="product-image laptop">
-                    💻
-                </div>
-                <div class="product-info">
-                    <div class="product-name">Dell XPS 13</div>
-                    <div class="product-description">Laptop ultradelgada con procesador Intel Core i7, 16GB RAM, 512GB SSD, pantalla 13.4"</div>
-                    <div class="product-price">$1,499.99</div>
-                    <div class="product-stock">Stock: 6 unidades</div>
-                    <button class="add-to-cart" onclick="addToCart(event, 5, 'Dell XPS 13', 1499.99)">
-                        Agregar al carrito
-                    </button>
-                </div>
-            </div>
-
-            <div class="product-card" onclick="viewProduct(6)">
-                <div class="product-image accessory">
-                    🎧
-                </div>
-                <div class="product-info">
-                    <div class="product-name">AirPods Pro 2</div>
-                    <div class="product-description">Auriculares inalámbricos con cancelación activa de ruido, chip H2, hasta 6 horas de batería</div>
-                    <div class="product-price">$249.99</div>
-                    <div class="product-stock">Stock: 25 unidades</div>
-                    <button class="add-to-cart" onclick="addToCart(event, 6, 'AirPods Pro 2', 249.99)">
-                        Agregar al carrito
-                    </button>
-                </div>
-            </div>
-
-            <div class="product-card" onclick="viewProduct(7)">
-                <div class="product-image tablet">
-                    📟
-                </div>
-                <div class="product-info">
-                    <div class="product-name">Surface Pro 9</div>
-                    <div class="product-description">Tablet 2-en-1 con procesador Intel Core i7, 16GB RAM, 256GB SSD, pantalla PixelSense de 13"</div>
-                    <div class="product-price">$1,599.99</div>
-                    <div class="product-stock">Stock: 4 unidades</div>
-                    <button class="add-to-cart" onclick="addToCart(event, 7, 'Surface Pro 9', 1599.99)">
-                        Agregar al carrito
-                    </button>
-                </div>
-            </div>
-
-            <div class="product-card" onclick="viewProduct(8)">
-                <div class="product-image accessory">
-                    ⌨️
-                </div>
-                <div class="product-info">
-                    <div class="product-name">Magic Keyboard</div>
-                    <div class="product-description">Teclado inalámbrico con retroiluminación, Touch ID, compatible con Mac y iPad</div>
-                    <div class="product-price">$179.99</div>
-                    <div class="product-stock">Stock: 18 unidades</div>
-                    <button class="add-to-cart" onclick="addToCart(event, 8, 'Magic Keyboard', 179.99)">
-                        Agregar al carrito
-                    </button>
-                </div>
-            </div>
-
-            <div class="product-card" onclick="viewProduct(9)">
-                <div class="product-image smartphone">
-                    📱
-                </div>
-                <div class="product-info">
-                    <div class="product-name">Google Pixel 7</div>
-                    <div class="product-description">Smartphone con chip Google Tensor G2, cámara de 50MP, pantalla OLED de 6.3"</div>
-                    <div class="product-price">$699.99</div>
-                    <div class="product-stock">Stock: 11 unidades</div>
-                    <button class="add-to-cart" onclick="addToCart(event, 9, 'Google Pixel 7', 699.99)">
-                        Agregar al carrito
-                    </button>
-                </div>
-            </div>
+            
         </div>
 
         <div id="pagination" class="pagination">
@@ -204,6 +71,12 @@
     <div class="cart-icon" onclick="viewCart()">
         🛒 Carrito <span id="cartCount" class="cart-count">0</span>
     </div>
+
+    <!-- Axios desde CDN -->
+<script src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"></script>
+<!-- Tu script -->
+<script src="app.js"></script>
+
 
     <!-- <script src="../scripts/app.js"></script>-->
     <!-- <script type="text/javascript" src="scripts/app.js"></script>-->
